@@ -12,6 +12,8 @@ This repository is intended for concise product guidance and updates that have b
 
 Only confirmed product information will be added. Ideas and work that are still being evaluated will remain unpublished until their status is clear.
 
+See the [changelog](CHANGELOG.md) for verified public-test updates.
+
 ## Visit FamPet
 
 [Open the FamPet website](https://fampet.app/)
