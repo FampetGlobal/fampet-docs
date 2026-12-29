@@ -17,3 +17,5 @@ See the [changelog](CHANGELOG.md) for verified public-test updates.
 ## Visit FamPet
 
 [Open the FamPet website](https://fampet.app/)
+
+To preview a walk entry without signing in, open [Care records](https://fampet.app/user?view=records&lang=en) and select **Play** → **Walk**. Sign in to add your own records.
